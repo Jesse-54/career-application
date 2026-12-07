@@ -418,7 +418,7 @@ form.addEventListener("submit", async function(e) {
 
     if (response.ok && result.ok) {
       form.style.display = "none";
-      document.getElementById("successMessage").style.display = "block";
+      document.getElementById("success-message").style.display = "block";
     } else {
       alert("Submission could not be confirmed. Please try again.");
       button.disabled = false;
